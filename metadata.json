@@ -1,0 +1,6 @@
+{
+  "name": "VPHS-SHS Class Scheduler",
+  "description": "Conflict-free, comfort-first class and faculty scheduler aligned with DepEd Senior High School curriculum standards for Vinzons Pilot High School.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
